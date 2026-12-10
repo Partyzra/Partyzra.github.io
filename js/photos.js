@@ -4376,6 +4376,76 @@ const PORTFOLIO_PHOTOS = [
       "city"
     ],
     "note": ""
+  },
+    {
+    "file": "Salt Lake City.jpg",
+    "title": "SLC",
+    "slug": "slc",
+    "album": "Salt Lake City",
+    "collection": "City",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [
+      "city"
+    ],
+    "note": ""
+  },
+    {
+    "file": "Salt Lake City1.jpg",
+    "title": "SLC",
+    "slug": "slc",
+    "album": "Kaysville",
+    "collection": "City",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [
+      "city"
+    ],
+    "note": ""
+  },
+    {
+    "file": "Salt Lake City2.jpg",
+    "title": "Backyard",
+    "slug": "backyard",
+    "album": "Kaysville",
+    "collection": "City",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [
+      "city"
+    ],
+    "note": ""
+  },
+    {
+    "file": "Salt Lake City3.jpg",
+    "title": "Backyard",
+    "slug": "backyard",
+    "album": "Kaysville",
+    "collection": "City",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [
+      "city"
+    ],
+    "note": ""
+  },
+    {
+    "file": "Salt Lake City4.jpg",
+    "title": "Backyard",
+    "slug": "backyard",
+    "album": "Kaysville",
+    "collection": "City",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [
+      "city"
+    ],
+    "note": ""
   }
 
 
