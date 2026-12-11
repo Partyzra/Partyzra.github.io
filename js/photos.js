@@ -2222,6 +2222,17 @@ const PORTFOLIO_PHOTOS = [
     ],
     "note": ""
   },
+    {
+    "file": "Ogden Bridge.jpg",
+    "album": "Ogden",
+    "title": "Under Bridge",
+    "collection": "Places & Structures",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [],
+    "note": ""
+  },
 {
     "file": "East Layton.jpg",
     "variants": ["Highway 891.jpg"],
@@ -3996,7 +4007,7 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville11.1.jpg",
+    "file": "Kaysville11.jpg",
     "variants": ["Kaysville11.2.jpg", "Kaysville11.3.jpg"],
     "title": "Stone Bench",
     "slug": "stonebench",
