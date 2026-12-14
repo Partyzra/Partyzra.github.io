@@ -4022,20 +4022,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville12.4.jpg",
-    "title": "Playground",
-    "slug": "playground",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville13.jpg",
     "title": "Parks & Rec",
     "slug": "parksnrec",
