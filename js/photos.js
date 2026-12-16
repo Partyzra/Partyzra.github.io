@@ -4404,7 +4404,8 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
     {
-    "file": "Salt Lake City2.jpg",
+    "file": "Salt Lake City2 rotated2.jpg",
+    "variants": ["Salt Lake City2.jpg"],
     "title": "SLC",
     "slug": "backyard",
     "album": "Salt Lake City",
