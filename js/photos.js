@@ -2943,19 +2943,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "New York17.jpg",
-    "title": "American Flag",
-    "album": "New York",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "New York18.jpg",
     "title": "Skyscraper",
     "album": "New York",
@@ -3921,20 +3908,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville.jpg",
-    "title": "House",
-    "slug": "house",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville1.jpg",
     "variants": ["Kaysville 37.jpg"],
     "title": "Tabernacle",
@@ -4291,22 +4264,8 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville39.jpg",
-    "variants": ["Kaysville40.jpg"],
-    "title": "Botanical Garden",
-    "slug": "botanicalgarden",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville42.jpg",
+    "variants": ["Kaysville39.jpg"],
     "title": "Botanical Garden",
     "slug": "botanicalgarden2",
     "album": "Kaysville",
