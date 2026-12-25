@@ -3908,21 +3908,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville1.jpg",
-    "variants": ["Kaysville 37.jpg"],
-    "title": "Tabernacle",
-    "slug": "tabernacle",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville2.jpg",
     "title": "Old Home",
     "slug": "oldhome",
@@ -3940,20 +3925,6 @@ const PORTFOLIO_PHOTOS = [
     "file": "Kaysville3.jpg",
     "title": "Old Home",
     "slug": "oldhome1",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville4.jpg",
-    "title": "Old Structure",
-    "slug": "creamery",
     "album": "Kaysville",
     "collection": "City",
     "year": "",
@@ -4109,20 +4080,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville26.jpg",
-    "title": "Iola Smith Memorial Parkway",
-    "slug": "memorialparkway",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville27.jpg",
     "title": "Slow Zone",
     "slug": "slowzone",
@@ -4151,94 +4108,9 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville29.jpg",
-    "title": "Giova",
-    "slug": "giova",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },  
-  {
-    "file": "Kaysville31.jpg",
-    "title": "Pet Grooming",
-    "slug": "petgrooming",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville32.jpg",
-    "title": "Garage",
-    "slug": "garage",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville33.jpg",
-    "variants": ["Kaysville33.1.jpg"],
-    "title": "Old Home",
-    "slug": "oldhome",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville34.jpg",
     "title": "Old Porch",
     "slug": "oldporch",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville35.jpg",
-    "title": "Roofing",
-    "slug": "roofing",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville36.jpg",
-    "title": "Enter",
-    "slug": "enter",
     "album": "Kaysville",
     "collection": "City",
     "year": "",
@@ -4279,23 +4151,9 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville43.jpg",
-    "title": "Botanical Garden",
-    "slug": "botanicalgarden3",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville44.jpg",
-    "title": "Botanical Garden",
-    "slug": "botanicalgarden4",
+    "title": "Drawings",
+    "slug": "drawings",
     "album": "Kaysville",
     "collection": "City",
     "year": "",
@@ -4337,7 +4195,7 @@ const PORTFOLIO_PHOTOS = [
     {
     "file": "Salt Lake City.jpg",
     "title": "The Valley",
-    "slug": "slc",
+    "slug": "valley",
     "album": "Salt Lake City",
     "collection": "City",
     "year": "",
@@ -4363,8 +4221,7 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
     {
-    "file": "Salt Lake City2 rotated2.jpg",
-    "variants": ["Salt Lake City2.jpg"],
+    "file": "Salt Lake City2.jpg",
     "title": "SLC",
     "slug": "backyard",
     "album": "Salt Lake City",
@@ -4419,7 +4276,6 @@ const PORTFOLIO_PHOTOS = [
     ],
     "note": ""
   }
-
 
 
 ];
