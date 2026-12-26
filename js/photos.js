@@ -3075,19 +3075,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "New York29.jpg",
-    "title": "New Yorkers",
-    "album": "New York",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "New York30.jpg",
     "title": "NY Building",
     "album": "New York",
