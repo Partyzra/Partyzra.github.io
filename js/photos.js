@@ -3908,20 +3908,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville2.jpg",
-    "title": "Old Home",
-    "slug": "oldhome",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville3.jpg",
     "title": "Old Home",
     "slug": "oldhome1",
@@ -3966,20 +3952,6 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Kaysville13.jpg",
-    "title": "Parks & Rec",
-    "slug": "parksnrec",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
     "file": "Kaysville15.1.jpg",
     "variants": ["Kaysville15.jpg"],
     "title": "Sugar Moose",
@@ -4013,34 +3985,6 @@ const PORTFOLIO_PHOTOS = [
     "variants": ["Kaysville18.jpg"],
     "title": "Bus Stop",
     "slug": "busstop1",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville20.jpg",
-    "title": "Madeleine Amour",
-    "slug": "madeleineamour",
-    "album": "Kaysville",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "Kaysville22.jpg",
-    "title": "Fire Department",
-    "slug": "firedepartment",
     "album": "Kaysville",
     "collection": "City",
     "year": "",
