@@ -2085,8 +2085,8 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "Railroad.jpg",
-    "variants": ["Railroad1.jpg"],
+    "file": "Railroad1.jpg",
+    "variants": ["Railroad.jpg"],
     "title": "Railroad",
     "collection": "Nature",
      "album": "Ogden",
@@ -2252,20 +2252,6 @@ const PORTFOLIO_PHOTOS = [
     "variants": ["East Layton1.jpg"],
     "title": "Highway 89",
     "collection": "Nature",
-    "album": "Layton",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "nature"
-    ],
-    "note": ""
-  },
-{
-    "file": "Retro Games.jpg",
-    "title": "Minus World",
-    "variants": ["Pokemon Machine.jpg"],
-    "collection": "Games",
     "album": "Layton",
     "year": "",
     "location": "",
