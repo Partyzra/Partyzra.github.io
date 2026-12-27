@@ -4192,6 +4192,20 @@ const PORTFOLIO_PHOTOS = [
       "city"
     ],
     "note": ""
+  },
+  {
+    "file": "New York90.jpg",
+    "title": "Playground",
+    "slug": "playground",
+    "album": "New York",
+    "collection": "City",
+    "year": "",
+    "location": "",
+    "featured": false,
+    "tags": [
+      "city"
+    ],
+    "note": ""
   }
 
 
