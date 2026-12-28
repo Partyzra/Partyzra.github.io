@@ -3469,7 +3469,8 @@ const PORTFOLIO_PHOTOS = [
     "note": ""
   },
   {
-    "file": "New York64.jpg",
+    "file": "New York64.1.jpg",
+    "variants": ["New York64.jpg"],
     "title": "Soccer Game",
     "album": "New York",
     "collection": "City",
@@ -3813,20 +3814,6 @@ const PORTFOLIO_PHOTOS = [
     "file": "New York86.jpg",
     "title": "Out of Order",
     "slug": "outoforder",
-    "album": "New York",
-    "collection": "City",
-    "year": "",
-    "location": "",
-    "featured": false,
-    "tags": [
-      "city"
-    ],
-    "note": ""
-  },
-  {
-    "file": "New York87.jpg",
-    "title": "Peeking Over",
-    "slug": "peekingover",
     "album": "New York",
     "collection": "City",
     "year": "",
